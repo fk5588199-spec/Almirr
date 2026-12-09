@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160f14">
+  <title>A Birthday Story for Khizzzyyy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar"><span class="live-dot"></span><span id="topDate">A LITTLE STORY, MADE WITH LOVE</span></div>
+
+  <main>
+    <section class="screen hero" id="welcome">
+      <div class="hero-image image-slot" data-slot="hero" role="img" aria-label="Birthday portrait"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">✧ A PRIVATE SURPRISE ✧</p>
+        <h1>A little surprise<br>is waiting for you.</h1>
+        <p class="subtle">A story made for one very special person.</p>
+      </div>
+      <div class="code-card">
+        <span class="lock">♙</span>
+        <h2>Enter the secret code</h2>
+        <p class="muted">Four little digits. You know the one.</p>
+        <div class="code-dots" id="dots"><i></i><i></i><i></i><i></i></div>
+        <div class="keypad" id="keypad">
+          <button>1</button><button>2</button><button>3</button>
+          <button>4</button><button>5</button><button>6</button>
+          <button>7</button><button>8</button><button>9</button>
+          <button data-action="clear">CLEAR</button><button>0</button><button data-action="back">⌫</button>
+        </div>
+        <p class="hint" id="codeHint">A tiny secret opens the story.</p>
+      </div>
+      <div class="scroll-note">SCROLL TO BEGIN ↓</div>
+    </section>
+
+    <section class="screen chapter intro" id="beginning">
+      <div class="portrait image-slot" data-slot="portrait1"></div>
+      <div class="chapter-copy">
+        <p class="eyebrow">01 · THE BEGINNING</p>
+        <h2>Some people make<br>ordinary days glow.</h2>
+        <p>And somehow, without even trying, you make the little moments feel a little more special.</p>
+        <button class="text-button" data-next="moments">TURN THE PAGE ↗</button>
+      </div>
+    </section>
+
+    <section class="screen chapter" id="moments">
+      <div class="chapter-copy">
+        <p class="eyebrow">02 · ONE OF THOSE LITTLE MOMENTS</p>
+        <h2>The Laughs In<br>Between</h2>
+        <p>Not every good memory needs a perfect plan. Sometimes the best ones are the random conversations and the unexpected smiles.</p>
+      </div>
+      <div class="feature-image image-slot" data-slot="portrait2"></div>
+    </section>
+
+    <section class="screen gallery-section" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW FAVOURITE FRAMES</p>
+        <h2>A gallery that feels<br>more like a memory wall.</h2>
+        <p>Tap any photograph to open it full-screen.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-photo image-slot" data-slot="gallery1" aria-label="Open photo one"></button>
+        <button class="gallery-photo image-slot" data-slot="gallery2" aria-label="Open photo two"></button>
+        <button class="gallery-photo image-slot" data-slot="gallery3" aria-label="Open photo three"></button>
+        <button class="gallery-photo image-slot" data-slot="gallery4" aria-label="Open photo four"></button>
+      </div>
+    </section>
+
+    <section class="screen collage-section" id="memorywall">
+      <p class="eyebrow">CHAPTER 03 · THE DETAILS</p>
+      <h2>One frame at a time,<br>it becomes a whole story.</h2>
+      <div class="polaroids">
+        <figure class="polaroid tilt-left"><div class="image-slot" data-slot="polaroid1"></div><figcaption>memory 01</figcaption></figure>
+        <figure class="polaroid tilt-right"><div class="image-slot" data-slot="polaroid2"></div><figcaption>memory 02</figcaption></figure>
+        <figure class="polaroid tilt-left"><div class="image-slot" data-slot="polaroid3"></div><figcaption>memory 03</figcaption></figure>
+      </div>
+      <p class="muted center">The collage builds itself as you scroll — each photo gets its own moment before joining the wall.</p>
+    </section>
+
+    <section class="screen quiz-section" id="quiz">
+      <div class="quiz-photo image-slot" data-slot="quiz1"></div>
+      <div class="quiz-content">
+        <p class="eyebrow">A LITTLE MEMORY GAME</p>
+        <p class="step" id="quizStep">QUESTION 1 / 3</p>
+        <h2 id="question">Which chapter fits this memory best?</h2>
+        <div class="answers" id="answers">
+          <button>The Beginning</button><button>The Finale</button><button>All the little moments</button>
+        </div>
+        <p class="quiz-feedback" id="quizFeedback"></p>
+        <button class="text-button" id="nextQuestion" hidden>NEXT ↗</button>
+      </div>
+    </section>
+
+    <section class="screen cake-section" id="cake">
+      <p class="eyebrow">MAKE A LITTLE WISH</p>
+      <h2>A birthday isn't complete<br>without a candle moment.</h2>
+      <p class="muted">Press and hold the button to blow out the candles.</p>
+      <div class="cake" id="cakeArt">
+        <div class="candles"><span></span><span></span><span></span><span></span></div>
+        <div class="tier tier-top"></div><div class="tier tier-mid"></div><div class="tier tier-bottom"></div>
+      </div>
+      <button class="hold-button" id="blowButton">✧ HOLD TO BLOW · 4 LEFT</button>
+      <p class="muted" id="cakeMessage">Make a wish, Khizzzyyy.</p>
+    </section>
+
+    <section class="screen letter-section" id="letter">
+      <p class="eyebrow">FOR HER NAME</p>
+      <div class="letter-image image-slot" data-slot="letter"></div>
+      <div class="letter-copy">
+        <h2>Happy Birthday,<br><span data-name>Khizzzyyy</span>.</h2>
+        <p>Almirrr wanted to make something that feels a little more personal than an ordinary birthday message.</p>
+        <p>May this next chapter bring you soft mornings, loud laughter, beautiful surprises, and memories worth keeping.</p>
+        <p class="signoff">With warm wishes,<br><strong data-wisher>Almirrr</strong></p>
+      </div>
+    </section>
+
+    <section class="screen final-section" id="final">
+      <div class="final-image image-slot" data-slot="final"></div><div class="final-shade"></div>
+      <div class="final-copy">
+        <p class="eyebrow">ONE LAST LITTLE NOTE</p>
+        <h2>Happy Birthday,<br><span data-name>Khizzzyyy</span>.</h2>
+        <p>I hope this year brings you calm days, exciting beginnings, good people, and memories you will always want to keep.</p>
+        <p>Thank you for being part of the memories.</p>
+        <button class="outline-button" id="replay">↻ REPLAY OUR STORY</button>
+        <p class="made">Made with care by <span data-wisher>Almirrr</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>✧ A LITTLE STORY ✧</span><span id="pageClock">—:—</span></footer>
+
+  <div class="lightbox" id="lightbox"><button id="closeLightbox">×</button><img id="lightboxImage" alt="Selected memory"></div>
+  <script src="script.js"></script>
+</body>
+</html>
